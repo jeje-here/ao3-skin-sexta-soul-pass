@@ -49,7 +49,3 @@ To switch back, go to **Skins → My Site Skins** and click **Revert to Default 
 The **6** and the hollow skull are PNGs loaded from Tumblr. If either link ever breaks, upload your own `.png`/`.jpg`/`.gif` somewhere public and swap the `url("...")` lines in the CSS (search for `tumblr`).
 
 **Image credit:** the Sexta **6** artwork is by an unknown artist (found via Pinterest). If it's yours, please open an issue and I'll credit you properly or take it down, whichever you prefer. 💙
-
-## Credits
-
-Skin by **jeje-here**. Built from scratch with a lot of love for two idiots who can't stop fighting each other. 💙🧡
