@@ -1124,16 +1124,26 @@ li.blurb .header h4.heading a:first-child {
   --gi-select-ink: #fff;
 }
 
-/* the ship tag: cyan -> orange, on real AO3 tag links */
-#main li.blurb ul.tags li a.tag[href*="Grimmjow%20Jaegerjaquez*s*Kurosaki%20Ichigo"],
-#main li.blurb ul.tags li a.tag[href*="Grimmjow%20Jaegerjaquez*s*Kurosaki%20Ichigo"]:visited,
-#main dl.work.meta dd a.tag[href*="Grimmjow%20Jaegerjaquez*s*Kurosaki%20Ichigo"],
-#main dl.work.meta dd a.tag[href*="Grimmjow%20Jaegerjaquez*s*Kurosaki%20Ichigo"]:visited {
+/* the ship tag: cyan -> orange, on real AO3 tag links.
+   Matches any romantic ship (the "/" is *s* in AO3 links) that has
+   both Grimmjow and Ichigo in it, whichever way it is spelled or ordered. */
+#main li.blurb ul.tags li.relationships a.tag[href*="Grimmjow"][href*="*s*"][href*="Ichigo"],
+#main li.blurb ul.tags li.relationships a.tag[href*="Grimmjow"][href*="*s*"][href*="Ichigo"]:visited,
+#main dl.work.meta dd.relationship a.tag[href*="Grimmjow"][href*="*s*"][href*="Ichigo"],
+#main dl.work.meta dd.relationship a.tag[href*="Grimmjow"][href*="*s*"][href*="Ichigo"]:visited,
+#main .tags a.tag[href*="Grimmjow"][href*="*s*"][href*="Ichigo"],
+#main .tags a.tag[href*="Grimmjow"][href*="*s*"][href*="Ichigo"]:visited {
   border-color: transparent;
   background: linear-gradient(90deg,#1fb6c6,#ff7a1a);
   color: #04080c;
   font-weight: 800;
   box-shadow: 0 0 14px rgba(63,211,224,.25), 0 0 14px rgba(255,122,26,.22);
+}
+
+#main li.blurb ul.tags li.relationships a.tag[href*="Grimmjow"][href*="*s*"][href*="Ichigo"]:hover,
+#main dl.work.meta dd.relationship a.tag[href*="Grimmjow"][href*="*s*"][href*="Ichigo"]:hover {
+  background: linear-gradient(90deg,#3fd3e0,#ff9b4d);
+  color: #04080c;
 }
 
 #main li.blurb ul.tags li.characters a.tag[href*="Grimmjow"],
@@ -1143,8 +1153,8 @@ li.blurb .header h4.heading a:first-child {
   color: #e8fdff;
 }
 
-#main li.blurb ul.tags li.characters a.tag[href*="Kurosaki%20Ichigo"],
-#main dl.work.meta dd.character a.tag[href*="Kurosaki%20Ichigo"] {
+#main li.blurb ul.tags li.characters a.tag[href*="Ichigo"],
+#main dl.work.meta dd.character a.tag[href*="Ichigo"] {
   border-color: #ff8a2b;
   background: rgba(255,122,26,.2);
   color: #fff0e3;
