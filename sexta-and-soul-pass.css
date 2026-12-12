@@ -1124,6 +1124,36 @@ li.blurb .header h4.heading a:first-child {
   --gi-select-ink: #fff;
 }
 
+/* every relationship tag: cyan -> orange gradient */
+#main li.blurb ul.tags li.relationships a.tag,
+#main li.blurb ul.tags li.relationships a.tag:link,
+#main li.blurb ul.tags li.relationships a.tag:visited,
+#main dl.work.meta dd.relationship a.tag,
+#main dl.work.meta dd.relationship a.tag:link,
+#main dl.work.meta dd.relationship a.tag:visited {
+  border-color: transparent;
+  background: linear-gradient(90deg,#1fb6c6,#ff7a1a);
+  color: #04080c;
+  font-weight: 700;
+}
+
+#main li.blurb ul.tags li.relationships a.tag:hover,
+#main dl.work.meta dd.relationship a.tag:hover {
+  background: linear-gradient(90deg,#3fd3e0,#ff9b4d);
+  color: #04080c;
+}
+
+/* friendship (&) tags: a softer see-through version */
+#main li.blurb ul.tags li.relationships a.tag[href*="*a*"],
+#main li.blurb ul.tags li.relationships a.tag[href*="*a*"]:visited,
+#main dl.work.meta dd.relationship a.tag[href*="*a*"],
+#main dl.work.meta dd.relationship a.tag[href*="*a*"]:visited {
+  border-color: rgba(243,239,230,.35);
+  background: linear-gradient(90deg,rgba(31,182,198,.28),rgba(255,122,26,.28));
+  color: #f3efe6;
+  font-weight: 600;
+}
+
 /* the ship tag: cyan -> orange, on real AO3 tag links.
    Matches any romantic ship (the "/" is *s* in AO3 links) that has
    both Grimmjow and Ichigo in it, whichever way it is spelled or ordered. */
@@ -1137,7 +1167,7 @@ li.blurb .header h4.heading a:first-child {
   background: linear-gradient(90deg,#1fb6c6,#ff7a1a);
   color: #04080c;
   font-weight: 800;
-  box-shadow: 0 0 14px rgba(63,211,224,.25), 0 0 14px rgba(255,122,26,.22);
+  box-shadow: 0 0 0 2px #ece6d8, -6px 0 18px rgba(63,211,224,.55), 6px 0 18px rgba(255,122,26,.5);
 }
 
 #main li.blurb ul.tags li.relationships a.tag[href*="Grimmjow"][href*="*s*"][href*="Ichigo"]:hover,
