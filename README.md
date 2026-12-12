@@ -28,7 +28,9 @@ Hueco Mundo night, a crescent moon, Grimmjow's jaw-bone **6**, hollow teeth divi
 - Pill-shaped buttons and tags
 - Clash-shadow headings with a cyan eye-mark swoosh
 - Fic title moved up, orange drop cap, a **6** over each chapter
-- GrimmIchi relationship and Grimmjow / Ichigo character tags get auto-coloured
+- The **GrimmIchi ship tag** gets a cyan → orange gradient, and the Grimmjow (cyan) / Ichigo (orange) character tags get auto-coloured on every fic
+
+  <img src="images/grimmichi_ship_tag.png" alt="GrimmIchi relationship tag with a cyan to orange gradient" width="560">
 - CSS-drawn rating / warning / category squares
 
 ## How to install
