@@ -1399,3 +1399,159 @@ li.blurb .header h5.fandoms {
   filter: invert(1) brightness(.85);
   opacity: .6;
 }
+
+/* ==========================================================
+   FIXES: user dashboard, dropdown menus, profile buttons
+   ========================================================== */
+
+/* header dropdowns (Fandoms, Browse, Search, About, Hi user) */
+#header .primary li.dropdown,
+#header .user li.dropdown {
+  background: transparent;
+}
+
+#header .primary li.dropdown ul.menu,
+#header .user li.dropdown ul.menu {
+  border: 1px solid var(--gi-edge);
+  border-radius: 14px;
+  background: var(--gi-menu);
+  background-image: none;
+  box-shadow: 0 14px 34px var(--gi-shadow);
+}
+
+#header .primary li.dropdown ul.menu li,
+#header .user li.dropdown ul.menu li {
+  background: transparent;
+  border-bottom: 1px solid var(--gi-line);
+}
+
+#header .primary li.dropdown ul.menu li a,
+#header .primary li.dropdown ul.menu li a:link,
+#header .primary li.dropdown ul.menu li a:visited,
+#header .user li.dropdown ul.menu li a,
+#header .user li.dropdown ul.menu li a:link,
+#header .user li.dropdown ul.menu li a:visited {
+  background: transparent;
+  color: var(--gi-ink);
+  border: 0;
+  border-radius: 0;
+  text-shadow: none;
+}
+
+#header .primary li.dropdown ul.menu li a:hover,
+#header .primary li.dropdown ul.menu li a:focus,
+#header .user li.dropdown ul.menu li a:hover,
+#header .user li.dropdown ul.menu li a:focus {
+  background: var(--gi-nav-hover-bg);
+  color: var(--gi-nav-hover);
+}
+
+/* dashboard box: drop AO3's thick red bars */
+#main #dashboard.own,
+#dashboard.own {
+  background: var(--gi-card);
+  border: 1px solid var(--gi-edge);
+  border-radius: 22px;
+}
+
+/* Pseuds list and any other pop-out list */
+#dashboard .secondary,
+#dashboard ul.secondary,
+#main .secondary {
+  background: var(--gi-menu);
+  border: 1px solid var(--gi-edge);
+  border-radius: 14px;
+  box-shadow: 0 14px 34px var(--gi-shadow);
+  color: var(--gi-ink);
+}
+
+#dashboard ul.secondary {
+  padding: 6px;
+  text-align: left;
+}
+
+#dashboard .secondary li a,
+#dashboard .secondary li a:visited,
+#dashboard .secondary li span,
+#main .secondary a,
+#main .secondary a:visited {
+  background: transparent;
+  color: var(--gi-ink);
+}
+
+#dashboard .secondary li a:hover,
+#main .secondary a:hover {
+  background: var(--gi-nav-hover-bg);
+  color: var(--gi-nav-hover);
+}
+
+/* dashboard boxes (Fandoms, Recent works, Series, Bookmarks) */
+#main .listbox,
+#main fieldset fieldset.listbox {
+  background: var(--gi-card);
+  border: 1px solid var(--gi-edge);
+  box-shadow: 0 10px 30px var(--gi-shadow);
+  color: var(--gi-ink);
+}
+
+#main .listbox>.heading,
+#main .listbox>h3.heading,
+#main .listbox .heading a:visited {
+  display: block;
+  padding: 14px 22px 4px;
+  color: var(--gi-head);
+  font-family: "Avenir Next Condensed","Arial Narrow","Roboto Condensed","Helvetica Neue",Inter,sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+#main .listbox .index,
+#main .listbox>.index {
+  background: transparent;
+  box-shadow: none;
+  padding: 8px 22px 18px;
+}
+
+#main .listbox li.blurb {
+  background: var(--gi-page);
+  box-shadow: none;
+}
+
+#main .listbox .index li {
+  color: var(--gi-ink-soft);
+}
+
+/* profile header: icon + Post New / Edit Works / Invitations */
+#main .primary.header.module .icon img,
+#main .primary.header.module p.icon {
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+#main .primary.header.module ul.actions a,
+#main .primary.header.module ul.actions a:link,
+#main .primary.header.module ul.actions a:visited,
+#main .primary.header.module ul.navigation a,
+#main .primary.header.module ul.navigation a:visited {
+  display: inline-block;
+  margin: 4px 5px;
+  padding: 8px 18px;
+  height: auto;
+  border: 1px solid var(--gi-edge);
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--gi-ink);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-shadow: none;
+}
+
+#main .primary.header.module ul.actions a:hover,
+#main .primary.header.module ul.actions a:focus,
+#main .primary.header.module ul.navigation a:hover {
+  background: var(--gi-pill-hover);
+  border-color: var(--gi-pill-hover);
+  color: var(--gi-pill-ink);
+}
