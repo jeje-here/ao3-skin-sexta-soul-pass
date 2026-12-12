@@ -1555,3 +1555,132 @@ li.blurb .header h5.fandoms {
   border-color: var(--gi-pill-hover);
   color: var(--gi-pill-ink);
 }
+
+/* ---------- Fixes: posting / edit forms and other white boxes ---------- */
+/* nested boxes (warning + category checkbox lists, etc.) */
+#main fieldset fieldset,
+#main fieldset dl dl,
+#main dd fieldset,
+#main form blockquote.userstuff {
+  background: var(--gi-page);
+  border: 1px solid var(--gi-line);
+  border-radius: 16px;
+  box-shadow: none;
+  color: var(--gi-ink);
+}
+
+#main fieldset dl,
+#main fieldset.actions,
+#main fieldset dl fieldset dl {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+/* AO3 makes required fields (Fandoms, Warnings) and their help text dark grey */
+#main form dd.required,
+#main .post .required .warnings,
+#main .required .autocomplete,
+#main .autocomplete .notice,
+#main form .footnote,
+#main form p.footnote,
+#main form dd .footnote {
+  color: var(--gi-ink-soft);
+}
+
+#main form dd.required,
+#main form dd.required label,
+#main form dd.required li.added {
+  color: var(--gi-ink);
+}
+
+/* section labels on long forms (Preface, Associations, Privacy...) */
+#main form.verbose legend,
+#main .verbose form legend {
+  height: auto;
+  width: auto;
+  font-size: 100%;
+  padding: 6px 16px;
+  background: var(--gi-card);
+  border: 1px solid var(--gi-edge);
+  border-radius: 999px;
+  box-shadow: none;
+  color: var(--gi-head);
+  font-weight: 700;
+  opacity: 1;
+}
+
+/* tag autocomplete dropdown */
+#main .autocomplete div.dropdown ul {
+  background: var(--gi-menu);
+  border: 1px solid var(--gi-edge);
+  border-radius: 12px;
+  color: var(--gi-ink);
+}
+
+#main .autocomplete .dropdown ul li:hover,
+#main .autocomplete .dropdown li.selected {
+  background: var(--gi-nav-hover-bg);
+  color: var(--gi-nav-hover);
+}
+
+/* pop-up boxes, expanding forms, sortable lists, date picker */
+#modal,
+div.dynamic,
+#main .toggled form,
+#main .dynamic form,
+#ui-datepicker-div,
+#tos_prompt {
+  background: var(--gi-card);
+  border: 1px solid var(--gi-edge);
+  color: var(--gi-ink);
+}
+
+#main .ui-sortable li {
+  background: var(--gi-page);
+  border: 1px solid var(--gi-line);
+  border-radius: 12px;
+  color: var(--gi-ink);
+}
+
+#main .ui-sortable li:hover {
+  background: var(--gi-card);
+}
+
+.ui-datepicker table,
+.ui-datepicker tr:hover,
+.ui-datepicker td:hover {
+  background: transparent;
+  color: var(--gi-ink);
+}
+
+/* tables (stats, history, skins list) */
+#main table,
+#main thead td {
+  background: var(--gi-card);
+  color: var(--gi-ink);
+}
+
+#main th,
+#main tr:hover,
+#main col.name {
+  background: var(--gi-page);
+  color: var(--gi-ink);
+}
+
+#main .statistics .index li:nth-of-type(even) {
+  background: rgba(255,255,255,.04);
+}
+
+/* misc light boxes */
+#main .nomination dt,
+#main .search [role="tooltip"],
+.splash .favorite li:nth-of-type(odd) a {
+  background: var(--gi-page);
+  color: var(--gi-ink);
+}
+
+/* the checkbox boxes already have a label on the left */
+#main form fieldset dd fieldset legend {
+  display: none;
+}
