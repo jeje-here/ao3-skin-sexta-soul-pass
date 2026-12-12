@@ -1,0 +1,1401 @@
+/* SEXTA AND SOUL PASS: a GrimmIchi AO3 site skin. One file for desktop + phone. Paste into a new SITE skin on AO3 (not a Work Skin). */
+
+body,
+body.javascript {
+  color: var(--gi-ink);
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+}
+
+#outer {
+  color: var(--gi-ink);
+  background: transparent;
+  font-size: 100%;
+}
+
+#inner {
+  position: relative;
+  z-index: 1;
+}
+
+::selection {
+  background: var(--gi-select);
+  color: var(--gi-select-ink);
+}
+
+a,
+a:link,
+a:visited:hover {
+  color: var(--gi-link);
+  border-bottom-color: var(--gi-link);
+}
+
+a:visited {
+  color: var(--gi-link-visited);
+}
+
+a:hover,
+a:focus {
+  color: var(--gi-link-hover);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.heading {
+  font-family: "Avenir Next Condensed","Arial Narrow","Roboto Condensed","Helvetica Neue",Inter,sans-serif;
+  color: var(--gi-head);
+}
+
+hr {
+  border-bottom-color: var(--gi-line);
+}
+
+.landmark,
+.landmark a {
+  color: transparent;
+}
+
+/* ---------- Header ---------- */
+#header {
+  position: relative;
+  z-index: 2;
+  background: transparent;
+  text-align: center;
+  padding: 0 0 6px;
+}
+
+#header .heading {
+  float: none;
+  display: block;
+  padding: 46px 4% 12px;
+  margin: 0;
+  text-align: center;
+}
+
+#header .heading a,
+#header .heading a:visited {
+  display: inline-block;
+  font-family: "Avenir Next Condensed","Arial Narrow","Roboto Condensed","Helvetica Neue",Inter,sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--gi-logo);
+  border: 0;
+  text-transform: uppercase;
+}
+
+#header .heading sup,
+#header .logo {
+  display: none;
+}
+
+#header .primary {
+  float: none;
+  display: block;
+  width: auto;
+  margin: 0 auto;
+  padding: 6px 2%;
+  text-align: center;
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+}
+
+#header .primary>li:first-of-type {
+  margin-left: 0;
+}
+
+#header .primary>li {
+  float: none;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+#header .primary>li>a,
+#header .primary>li>a:visited,
+#header .user>li>a,
+#header .user>li>a:visited {
+  display: inline-block;
+  padding: 6px 12px;
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--gi-nav);
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+}
+
+#header .primary>li>a:hover,
+#header .primary>li.open>a,
+#header .user>li>a:hover,
+#header .user>li.open>a {
+  color: var(--gi-nav-hover);
+  background: var(--gi-nav-hover-bg);
+}
+
+#greeting {
+  float: none;
+  display: block;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+#greeting .user {
+  float: none;
+  display: block;
+}
+
+#greeting .user>li {
+  float: none;
+  display: inline-block;
+}
+
+#greeting .user>li>a,
+#greeting .user>li>a:visited {
+  font-size: 13px;
+  color: var(--gi-ink-soft);
+}
+
+#header .menu,
+#small_login {
+  border: 1px solid var(--gi-edge);
+  border-radius: 14px;
+  background: var(--gi-menu);
+  box-shadow: 0 14px 34px var(--gi-shadow);
+  text-align: left;
+  overflow: hidden;
+}
+
+#header .menu a,
+#header .menu a:visited,
+#header .primary .menu a {
+  color: var(--gi-ink);
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+#header .menu a:hover,
+#header .menu a:focus {
+  background: var(--gi-nav-hover-bg);
+  color: var(--gi-nav-hover);
+}
+
+#header .search {
+  float: none;
+  display: inline-block;
+  margin: 4px 0 0 10px;
+  vertical-align: middle;
+}
+
+#header #search p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+#header #search input.text {
+  width: 210px;
+  max-width: 100%;
+  margin: 0 6px 0 0;
+  padding: 7px 14px;
+  border: 1px solid var(--gi-input-edge);
+  border-radius: 999px;
+  background: var(--gi-input);
+  color: var(--gi-ink);
+  font-size: 15px;
+}
+
+#header #search input.button {
+  margin: 0;
+  padding: 7px 18px;
+  font-size: 15px;
+}
+
+#header h2 {
+  border-top-color: var(--gi-line);
+  color: var(--gi-head);
+}
+
+/* ---------- Main region ---------- */
+#main {
+  color: var(--gi-ink);
+  font-size: 16px;
+  line-height: 1.55;
+  max-width: 1180px;
+  margin: 0 auto;
+  float: none;
+  box-sizing: border-box;
+}
+
+#main>h2,
+#main>h2.heading,
+#main .primary.header.module h2.heading {
+  font-family: "Avenir Next Condensed","Arial Narrow","Roboto Condensed","Helvetica Neue",Inter,sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--gi-head);
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+#main>h2.heading a.tag,
+#main>h2.heading a.tag:visited {
+  color: var(--gi-accent-a);
+  border: 0;
+}
+
+#main>h3,
+#main h3.heading {
+  color: var(--gi-head);
+}
+
+/* pagination */
+ol.pagination {
+  text-align: center;
+}
+
+#main ol.pagination li a,
+#main ol.pagination li a:link,
+#main ol.pagination li a:visited,
+#main ol.pagination li span {
+  display: inline-block;
+  height: auto;
+  line-height: 1.4;
+  font-size: 15px;
+  min-width: 34px;
+  padding: 5px 10px;
+  border: 1px solid var(--gi-edge);
+  border-radius: 999px;
+  background: var(--gi-card);
+  color: var(--gi-ink);
+  box-sizing: border-box;
+}
+
+#main ol.pagination li span.current {
+  background: var(--gi-pill);
+  border-color: var(--gi-pill);
+  color: var(--gi-pill-ink);
+  font-weight: 700;
+}
+
+#main ol.pagination li span.disabled {
+  opacity: .45;
+}
+
+/* small navigation links under page headings */
+#main>ul.navigation.actions a,
+#main>ul.navigation.actions a:visited,
+#main>.navigation.actions a {
+  padding: 4px 14px;
+  border: 1px solid var(--gi-edge);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--gi-ink);
+  box-shadow: none;
+}
+
+/* ---------- Cards ---------- */
+li.blurb,
+#workskin,
+fieldset,
+.listbox,
+#dashboard,
+li.comment,
+div.comment,
+.news .post,
+form.filters,
+.filters fieldset,
+.splash .module {
+  border-radius: 22px;
+}
+
+li.blurb,
+.listbox,
+.news .post,
+.splash .module,
+li.comment,
+div.comment {
+  background: var(--gi-card);
+  border: 1px solid var(--gi-edge);
+  box-shadow: 0 10px 30px var(--gi-shadow);
+  color: var(--gi-ink);
+}
+
+li.blurb {
+  margin: 0 0 22px;
+  padding: 20px 26px 18px;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+li.blurb .header h4.heading {
+  font-family: "Avenir Next Condensed","Arial Narrow","Roboto Condensed","Helvetica Neue",Inter,sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--gi-ink-soft);
+  margin-right: 0;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+li.blurb .header h4.heading a:first-child,
+li.blurb .header h4.heading a:first-child:visited {
+  color: var(--gi-title);
+  border: 0;
+}
+
+li.blurb .header h4.heading a[rel="author"],
+li.blurb .header h4.heading a[rel="author"]:visited {
+  color: var(--gi-accent-a);
+  font-size: 17px;
+  border: 0;
+}
+
+li.blurb .header h5.fandoms {
+  margin-top: 8px;
+  margin-right: 0;
+}
+
+li.blurb .header h5.fandoms span.landmark {
+  display: none;
+}
+
+li.blurb .header .datetime {
+  position: static;
+  float: none;
+  display: block;
+  margin: 6px 0 0 70px;
+  text-align: left;
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  color: var(--gi-ink-soft);
+  font-size: 13px;
+  letter-spacing: .06em;
+}
+
+li.blurb .header .heading {
+  margin-left: 70px;
+}
+
+li.blurb blockquote.summary,
+li.blurb .summary {
+  margin: 12px 0 8px;
+  padding: 0 0 0 14px;
+  border-left: 3px solid var(--gi-accent-b);
+  font-family: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  font-size: 17px;
+  line-height: 1.6;
+  text-align: left;
+  color: var(--gi-ink);
+}
+
+li.blurb dl.stats {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--gi-line);
+  text-align: right;
+}
+
+li.blurb dl.stats dt,
+#main dl.work.meta dl.stats dt {
+  font-size: 13px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--gi-ink-soft);
+  font-weight: 600;
+}
+
+li.blurb dl.stats dd,
+#main dl.work.meta dl.stats dd {
+  margin-right: 14px;
+  font-size: 15px;
+  color: var(--gi-ink);
+}
+
+li.blurb dl.stats dd a,
+li.blurb dl.stats dd a:visited,
+#main dl.work.meta dl.stats dd a,
+#main dl.work.meta dl.stats dd a:visited {
+  color: var(--gi-accent-b);
+  border: 0;
+}
+
+/* ---------- Required-tag squares, drawn in CSS ---------- */
+.required-tags {
+  width: 58px;
+  height: 58px;
+}
+
+.required-tags li {
+  width: 25px;
+  height: 25px;
+}
+
+.required-tags li a,
+.required-tags li a:visited {
+  border: 0;
+}
+
+.required-tags span {
+  display: block;
+  width: 25px;
+  height: 25px;
+  border-radius: 7px;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 25px;
+  color: #fff;
+  background: #6b7280;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.18);
+}
+
+.required-tags span .text {
+  display: none;
+}
+
+.required-tags span:before {
+  content: '?';
+}
+
+.required-tags .rating-general-audience { background: #3e9b5c; }
+.required-tags .rating-general-audience:before { content: 'G'; }
+.required-tags .rating-teen { background: #c9a227; }
+.required-tags .rating-teen:before { content: 'T'; }
+.required-tags .rating-mature { background: #e07a1f; }
+.required-tags .rating-mature:before { content: 'M'; }
+.required-tags .rating-explicit { background: #c0392b; }
+.required-tags .rating-explicit:before { content: 'E'; }
+.required-tags .rating-notrated { background: #8a8f9c; }
+.required-tags .rating-notrated:before { content: ''; }
+.required-tags .warning-yes { background: #c0392b; }
+.required-tags .warning-yes:before { content: '!'; }
+.required-tags .warning-choosenotto { background: #e07a1f; }
+.required-tags .warning-choosenotto:before { content: '?'; }
+.required-tags .warning-no { background: #8a8f9c; }
+.required-tags .warning-no:before { content: ''; }
+.required-tags .external-work { background: #3f63c7; }
+.required-tags .category-slash,
+.required-tags .category-femslash,
+.required-tags .category-het,
+.required-tags .category-gen,
+.required-tags .category-multi,
+.required-tags .category-other { background: var(--gi-cat); }
+.required-tags .category-slash:before { content: '♂♂'; font-size: 10px; }
+.required-tags .category-femslash:before { content: '♀♀'; font-size: 10px; }
+.required-tags .category-het:before { content: '♀♂'; font-size: 10px; }
+.required-tags .category-gen:before { content: '○'; }
+.required-tags .category-multi:before { content: '✦'; }
+.required-tags .category-other:before { content: '·'; }
+.required-tags .category-none { background: #8a8f9c; }
+.required-tags .category-none:before { content: ''; }
+.required-tags .complete-yes { background: #3e9b5c; }
+.required-tags .complete-yes:before { content: '✓'; }
+.required-tags .complete-no { background: #c0392b; }
+.required-tags .complete-no:before { content: '…'; }
+
+/* ---------- Tag pills (blurbs + work front matter) ---------- */
+#main dl.work.meta dd ul li,
+#main li.blurb ul.tags li {
+  display: inline-block;
+  margin: 3px 6px 3px 0;
+  padding: 0;
+}
+
+#main dl.work.meta dd ul li:after,
+#main dl.work.meta dd a.tag:after,
+#main li.blurb ul.tags li:after,
+#main li.blurb ul.tags a.tag:after,
+#main li.blurb .header h5.fandoms a.tag:after {
+  content: none;
+  display: none;
+}
+
+#main li.blurb ul.tags {
+  line-height: 1.5;
+  margin-top: 10px;
+}
+
+#main dl.work.meta dd a.tag,
+#main dl.work.meta dd a.tag:visited,
+#main li.blurb ul.tags a.tag,
+#main li.blurb ul.tags a.tag:visited,
+#main li.blurb .header h5.fandoms a.tag,
+#main li.blurb .header h5.fandoms a.tag:visited {
+  display: inline-block;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 3px 13px;
+  border: 1px solid var(--gi-tag-edge);
+  border-radius: 999px;
+  background: var(--gi-tag);
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--gi-tag-ink);
+  white-space: normal;
+  overflow-wrap: break-word;
+  transition: background .2s, border-color .2s, color .2s, box-shadow .2s;
+}
+
+#main dl.work.meta dd a.tag:hover,
+#main li.blurb ul.tags a.tag:hover,
+#main li.blurb .header h5.fandoms a.tag:hover {
+  border-color: var(--gi-accent-a);
+  box-shadow: 0 0 12px var(--gi-glow-a);
+  color: var(--gi-ink);
+}
+
+#main li.blurb ul.tags li.warnings a.tag,
+#main li.blurb ul.tags li.warnings a.tag:visited,
+#main dl.work.meta dd.warning a.tag,
+#main dl.work.meta dd.warning a.tag:visited {
+  border-color: var(--gi-warn-edge);
+  background: var(--gi-warn);
+  color: var(--gi-warn-ink);
+}
+
+#main li.blurb ul.tags li.relationships a.tag,
+#main li.blurb ul.tags li.relationships a.tag:visited,
+#main dl.work.meta dd.relationship a.tag,
+#main dl.work.meta dd.relationship a.tag:visited {
+  border-color: var(--gi-ship-edge);
+  background: var(--gi-ship);
+  color: var(--gi-ship-ink);
+  font-weight: 600;
+}
+
+#main li.blurb ul.tags li.characters a.tag,
+#main li.blurb ul.tags li.characters a.tag:visited,
+#main dl.work.meta dd.character a.tag,
+#main dl.work.meta dd.character a.tag:visited {
+  border-color: var(--gi-char-edge);
+  background: var(--gi-char);
+  color: var(--gi-char-ink);
+}
+
+#main li.blurb .header h5.fandoms a.tag,
+#main li.blurb .header h5.fandoms a.tag:visited,
+#main dl.work.meta dd.fandom a.tag,
+#main dl.work.meta dd.fandom a.tag:visited {
+  border-color: var(--gi-fandom-edge);
+  background: transparent;
+  color: var(--gi-ink);
+}
+
+/* ---------- Pill buttons ---------- */
+#main ul.work.navigation>li>a,
+#main ul.work.navigation>li>a:link,
+#main ul.work.navigation>li>a:visited,
+#main ul.work.navigation input[type="submit"],
+#main .feedback .actions a,
+#main .feedback .actions a:link,
+#main .feedback .actions a:visited,
+#main .feedback .actions input,
+#main li.blurb ul.actions a,
+#main li.blurb ul.actions a:visited,
+#main li.blurb ul.actions input,
+#main p.submit input,
+#main dd.submit input,
+#main dd.submit a,
+#main dd.submit a:visited,
+#main form .actions input,
+#main form .actions a,
+#main form .actions a:visited,
+#main input[type="submit"],
+#main button,
+#main .actions a.button,
+#header #search input.button,
+#footer .actions a.button {
+  display: inline-block;
+  margin: 4px 5px;
+  padding: 8px 18px;
+  border: 1px solid var(--gi-pill-edge);
+  border-radius: 999px;
+  background: var(--gi-pill);
+  box-shadow: 0 6px 18px -10px var(--gi-shadow);
+  color: var(--gi-pill-ink);
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  text-transform: none;
+  text-shadow: none;
+  line-height: 1.3;
+  white-space: nowrap;
+  max-width: 100%;
+  box-sizing: border-box;
+  height: auto;
+  cursor: pointer;
+  transition: background .2s, box-shadow .2s, transform .15s;
+}
+
+#main ul.work.navigation>li>a:hover,
+#main ul.work.navigation>li>a:focus,
+#main ul.work.navigation input[type="submit"]:hover,
+#main .feedback .actions a:hover,
+#main .feedback .actions input:hover,
+#main li.blurb ul.actions a:hover,
+#main li.blurb ul.actions input:hover,
+#main p.submit input:hover,
+#main dd.submit input:hover,
+#main dd.submit a:hover,
+#main form .actions input:hover,
+#main form .actions a:hover,
+#main input[type="submit"]:hover,
+#main button:hover,
+#main .actions a.button:hover,
+#header #search input.button:hover,
+#header #search input.button:focus {
+  background: var(--gi-pill-hover);
+  border-color: var(--gi-pill-hover);
+  box-shadow: 0 0 0 3px var(--gi-glow-b), 0 8px 20px -10px var(--gi-shadow);
+  color: var(--gi-pill-ink);
+  transform: translateY(-1px);
+}
+
+#main ul.work.navigation {
+  margin: 0 auto 6px;
+  max-width: 100%;
+  text-align: center;
+  float: none;
+}
+
+#main ul.work.navigation>li {
+  margin: 0;
+  float: none;
+  display: inline-block;
+}
+
+#main ul.work.navigation .menu,
+#main .actions .menu {
+  border: 1px solid var(--gi-edge);
+  border-radius: 14px;
+  background: var(--gi-menu);
+  box-shadow: 0 14px 34px var(--gi-shadow);
+}
+
+#main ul.work.navigation .menu a,
+#main ul.work.navigation .menu a:visited {
+  color: var(--gi-ink);
+  background: transparent;
+  border: 0;
+}
+
+/* ---------- Work front matter card ---------- */
+#main div.wrapper {
+  margin: 10px auto 26px;
+  max-width: 940px;
+  box-sizing: border-box;
+}
+
+#main dl.work.meta {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 22px 28px 20px;
+  border: 1px solid var(--gi-edge);
+  border-radius: 22px;
+  background: var(--gi-card);
+  box-shadow: 0 12px 34px var(--gi-shadow);
+  color: var(--gi-ink);
+  box-sizing: border-box;
+  float: none;
+}
+
+#main dl.work.meta>dt,
+#main dl.work.meta>dt a,
+#main dl.work.meta>dt a:visited {
+  padding-top: 10px;
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .03em;
+  color: var(--gi-meta-label);
+  border: 0;
+}
+
+#main dl.work.meta>dd {
+  padding: 6px 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--gi-ink);
+}
+
+/* ---------- The work itself ---------- */
+#workskin {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 34px 7% 40px;
+  border: 1px solid var(--gi-edge);
+  border-radius: 22px;
+  background: var(--gi-page);
+  box-shadow: 0 12px 34px var(--gi-shadow);
+  box-sizing: border-box;
+  position: static;
+}
+
+#workskin .preface {
+  border: 0;
+  margin: 0;
+}
+
+#workskin .preface h2.title {
+  font-family: "Avenir Next Condensed","Arial Narrow","Roboto Condensed","Helvetica Neue",Inter,sans-serif;
+  color: var(--gi-title);
+}
+
+#workskin .preface h3.byline {
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+#workskin .preface h3.byline a,
+#workskin .preface h3.byline a:visited {
+  color: var(--gi-accent-a);
+  border: 0;
+}
+
+#workskin .preface .module h3.heading {
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gi-accent-b);
+}
+
+#workskin .preface blockquote.userstuff,
+#workskin .preface .userstuff {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--gi-ink);
+  margin-left: 0;
+}
+
+#chapters .chapter .preface h3.title {
+  margin-top: 36px;
+  font-family: "Avenir Next Condensed","Arial Narrow","Roboto Condensed","Helvetica Neue",Inter,sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--gi-title);
+  text-align: center;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+#chapters .chapter .preface h3.title a,
+#chapters .chapter .preface h3.title a:visited {
+  display: inline-block;
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--gi-accent-b);
+  border: 0;
+}
+
+#chapters .userstuff,
+#chapters .userstuff p,
+#chapters .userstuff li,
+#chapters .userstuff blockquote,
+#workskin .end.notes .userstuff {
+  font-family: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+}
+
+#chapters .userstuff {
+  font-size: 19px;
+  line-height: 1.72;
+  color: var(--gi-story-ink);
+}
+
+#chapters .userstuff p {
+  margin: 1.05em auto;
+}
+
+#chapters .userstuff a {
+  color: var(--gi-accent-a);
+}
+
+/* kudos / comments row */
+#feedback,
+.feedback {
+  text-align: center;
+}
+
+#main #new_kudo input,
+#main #kudo_submit {
+  background: var(--gi-kudos);
+  border-color: var(--gi-kudos);
+  color: var(--gi-kudos-ink);
+}
+
+/* ---------- Forms ---------- */
+fieldset,
+form dl,
+fieldset dl dl,
+fieldset fieldset fieldset,
+fieldset fieldset dl dl,
+dd.hideme,
+form blockquote.userstuff {
+  background: var(--gi-card);
+  border: 1px solid var(--gi-edge);
+  box-shadow: none;
+}
+
+legend {
+  background: transparent;
+  border: 0;
+  color: var(--gi-head);
+  font-family: "Avenir Next Condensed","Arial Narrow","Roboto Condensed","Helvetica Neue",Inter,sans-serif;
+}
+
+input,
+textarea,
+select,
+.autocomplete div.dropdown ul,
+input[type="text"],
+input[type="search"],
+input[type="email"],
+input[type="password"] {
+  background: var(--gi-input);
+  border: 1px solid var(--gi-input-edge);
+  border-radius: 12px;
+  color: var(--gi-ink);
+  box-shadow: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  background: var(--gi-input);
+  border-color: var(--gi-accent-a);
+  box-shadow: 0 0 0 3px var(--gi-glow-a);
+  outline: none;
+}
+
+label,
+form dt {
+  color: var(--gi-ink);
+}
+
+/* filters sidebar on work lists */
+#main form.filters fieldset,
+#main form.filters fieldset>dl {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+form.filters,
+.filters fieldset {
+  background: var(--gi-card);
+  border: 1px solid var(--gi-edge);
+}
+
+form.filters dt,
+form.filters dt label,
+form.filters h4.heading,
+.filters .expander,
+.filters button.expander {
+  color: var(--gi-ink);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+}
+
+#main form.filters .expander,
+#main form.filters button.expander {
+  display: block;
+  margin: 2px 0;
+  padding: 6px 4px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: var(--gi-ink);
+  font-weight: 600;
+  text-align: left;
+}
+
+/* ---------- Dashboard (user pages sidebar) ---------- */
+#dashboard {
+  background: var(--gi-card);
+  border: 1px solid var(--gi-edge);
+  box-shadow: 0 10px 30px var(--gi-shadow);
+  padding: 14px 10px;
+}
+
+#dashboard a,
+#dashboard a:visited,
+#dashboard span {
+  color: var(--gi-ink);
+  border-radius: 999px;
+  word-break: normal;
+}
+
+#dashboard a:hover,
+#dashboard .current {
+  background: var(--gi-nav-hover-bg);
+  color: var(--gi-nav-hover);
+  box-shadow: none;
+}
+
+#dashboard ul {
+  border-top-color: var(--gi-line);
+}
+
+/* ---------- System messages ---------- */
+.flash,
+.notice,
+.comment_notice,
+.kudos_notice,
+ul.notes,
+.caution,
+.error,
+.alert,
+.message {
+  border-radius: 14px;
+  background: var(--gi-card);
+  border: 1px solid var(--gi-accent-b);
+  color: var(--gi-ink);
+  box-shadow: none;
+}
+
+.error,
+.alert {
+  border-color: var(--gi-warn-edge);
+}
+
+/* ---------- Comments ---------- */
+li.comment .heading,
+li.comment h4.heading {
+  color: var(--gi-ink);
+  background: transparent;
+}
+
+li.comment .icon {
+  border-radius: 999px;
+}
+
+/* ---------- Footer ---------- */
+#footer {
+  margin-top: 40px;
+  padding: 26px 4% 34px;
+  background: var(--gi-footer);
+  border-top: 1px solid var(--gi-line);
+  box-shadow: none;
+  color: var(--gi-ink-soft);
+}
+
+#footer a,
+#footer a:visited {
+  color: var(--gi-ink-soft);
+  border: 0;
+}
+
+#footer a:hover {
+  color: var(--gi-link-hover);
+}
+
+#footer .heading {
+  color: var(--gi-head);
+  font-family: "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Inter,Arial,sans-serif;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  font-size: 13px;
+  word-break: normal;
+}
+
+/* ---------- Phone-friendly without @media ---------- */
+#workskin,
+#main dl.work.meta,
+li.blurb,
+#main div.wrapper {
+  max-width: 100%;
+}
+
+#main dl.work.meta>dt {
+  flex-basis: 160px;
+}
+
+#header .heading a,
+#main>h2.heading a.tag,
+#workskin .preface h2.title,
+#chapters .chapter .preface h3.title,
+li.blurb .header h4.heading a:first-child {
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+/* ---------- Fic title moved up  ----------
+   AO3 skins can't copy text, so the title is moved, not duplicated.
+   It's anchored at its bottom edge, so long titles grow upward. */
+#main.works-show,
+#main.chapters-show {
+  position: relative;
+  padding-top: 190px;
+}
+
+#main.works-show #workskin .preface h2.title,
+#main.chapters-show #workskin .preface h2.title {
+  position: absolute;
+  top: 168px;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0 5%;
+  transform: translateY(-100%);
+  text-align: center;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+/* ---------- GrimmIchi shared bits ---------- */
+#outer {
+  --gi-ink: #eceff4;
+  --gi-ink-soft: #9aa3b2;
+  --gi-head: #f4f4f0;
+  --gi-title: #ffffff;
+  --gi-logo: #ffffff;
+  --gi-link: #4fe0ec;
+  --gi-link-visited: #ffb27a;
+  --gi-link-hover: #ffffff;
+  --gi-line: rgba(255,255,255,.12);
+  --gi-edge: rgba(243,239,230,.75);
+  --gi-card: #0c0e13;
+  --gi-page: #0b0c11;
+  --gi-menu: #0e1016;
+  --gi-shadow: rgba(0,0,0,.8);
+  --gi-accent-a: #3fd3e0;
+  --gi-accent-b: #ff8a2b;
+  --gi-glow-a: rgba(63,211,224,.28);
+  --gi-glow-b: rgba(255,138,43,.3);
+  --gi-pill: #ff7a1a;
+  --gi-pill-edge: #ff7a1a;
+  --gi-pill-hover: #ff9b4d;
+  --gi-pill-ink: #120700;
+  --gi-nav: #e7e9ee;
+  --gi-nav-hover: #05080c;
+  --gi-nav-hover-bg: #3fd3e0;
+  --gi-input: #05070b;
+  --gi-input-edge: rgba(243,239,230,.4);
+  --gi-tag: rgba(255,255,255,.05);
+  --gi-tag-edge: rgba(243,239,230,.28);
+  --gi-tag-ink: #dfe3ea;
+  --gi-warn: rgba(160,24,36,.22);
+  --gi-warn-edge: #c0283a;
+  --gi-warn-ink: #ffb0b8;
+  --gi-ship: rgba(255,122,26,.14);
+  --gi-ship-edge: rgba(255,138,43,.6);
+  --gi-ship-ink: #ffd2ae;
+  --gi-char: rgba(63,211,224,.1);
+  --gi-char-edge: rgba(63,211,224,.45);
+  --gi-char-ink: #c9f6fb;
+  --gi-fandom-edge: rgba(243,239,230,.55);
+  --gi-meta-label: #f3efe6;
+  --gi-story-ink: #e3e6ec;
+  --gi-kudos: #3fd3e0;
+  --gi-kudos-ink: #04121a;
+  --gi-cat: #1f8fa0;
+  --gi-footer: #050608;
+  --gi-select: rgba(255,122,26,.5);
+  --gi-select-ink: #fff;
+}
+
+/* the ship tag: cyan -> orange, on real AO3 tag links */
+#main li.blurb ul.tags li a.tag[href*="Grimmjow%20Jaegerjaquez*s*Kurosaki%20Ichigo"],
+#main li.blurb ul.tags li a.tag[href*="Grimmjow%20Jaegerjaquez*s*Kurosaki%20Ichigo"]:visited,
+#main dl.work.meta dd a.tag[href*="Grimmjow%20Jaegerjaquez*s*Kurosaki%20Ichigo"],
+#main dl.work.meta dd a.tag[href*="Grimmjow%20Jaegerjaquez*s*Kurosaki%20Ichigo"]:visited {
+  border-color: transparent;
+  background: linear-gradient(90deg,#1fb6c6,#ff7a1a);
+  color: #04080c;
+  font-weight: 800;
+  box-shadow: 0 0 14px rgba(63,211,224,.25), 0 0 14px rgba(255,122,26,.22);
+}
+
+#main li.blurb ul.tags li.characters a.tag[href*="Grimmjow"],
+#main dl.work.meta dd.character a.tag[href*="Grimmjow"] {
+  border-color: #3fd3e0;
+  background: rgba(63,211,224,.2);
+  color: #e8fdff;
+}
+
+#main li.blurb ul.tags li.characters a.tag[href*="Kurosaki%20Ichigo"],
+#main dl.work.meta dd.character a.tag[href*="Kurosaki%20Ichigo"] {
+  border-color: #ff8a2b;
+  background: rgba(255,122,26,.2);
+  color: #fff0e3;
+}
+
+
+/* ==========================================================
+   SEXTA AND SOUL PASS: theme layer
+   IMAGES: the Sexta 6 and the hollow skull are PNGs hosted on
+   Tumblr. AO3 only loads links ending in .png/.jpg/.gif.
+   ========================================================== */
+
+#outer {
+  --gi-pill: #ece6d8;
+  --gi-pill-edge: #ece6d8;
+  --gi-pill-hover: #ff8a2b;
+  --gi-pill-ink: #0b0a0c;
+  --gi-nav-hover-bg: #ece6d8;
+}
+
+body,
+body.javascript {
+  background-color: #06070c;
+  background-image:
+    radial-gradient(ellipse 50% 600px at 0 30%,rgba(255,122,26,.07),rgba(255,122,26,0) 100%),
+    radial-gradient(ellipse 50% 600px at 100% 30%,rgba(63,211,224,.08),rgba(63,211,224,0) 100%),
+    linear-gradient(180deg,#020308 0,#070a14 500px,#0a0c14 100%);
+  background-attachment: fixed;
+}
+
+/* ---------- Header (Sexta) with the Mask vs Mask moon ---------- */
+#header {
+  padding-bottom: 46px;
+  background:
+    radial-gradient(circle 42px at right 44px top 40px,#03040a 97%,rgba(3,4,10,0) 100%),
+    radial-gradient(circle 45px at right 64px top 54px,#f4f1ea 96%,rgba(244,241,234,0) 100%),
+    radial-gradient(circle 120px at right 64px top 54px,rgba(255,240,230,.15),rgba(255,240,230,0) 100%),
+    radial-gradient(ellipse 50% 260px at 50% 0,rgba(63,211,224,.12),rgba(63,211,224,0) 100%);
+  background-repeat: no-repeat;
+}
+
+/* jaw-bone teeth along the bottom of the header */
+#header:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 26px;
+  background-image:
+    linear-gradient(to bottom right,#ece6d8 50%,rgba(236,230,216,0) 50%),
+    linear-gradient(to bottom left,#ece6d8 50%,rgba(236,230,216,0) 50%);
+  background-size: 22px 26px,22px 16px;
+  background-position: 0 0,11px 0;
+  background-repeat: repeat-x;
+  border-top: 4px solid #ece6d8;
+  filter: drop-shadow(0 3px 0 rgba(0,0,0,.6));
+}
+
+#header .heading {
+  position: relative;
+  padding-top: 20px;
+}
+
+/* Sexta 6: bone outline + cyan shadow so the black ink shows on dark */
+#header .heading:before {
+  content: '';
+  display: block;
+  width: 132px;
+  height: 147px;
+  margin: 0 auto 2px;
+  background: url("https://64.media.tumblr.com/3ac6b9b29533b67ef9dbfc6b5e8c398f/ee0cc403eee83dcb-10/s640x960/3277abaa64758be57540c1e1c253ad239c4988eb.png") center no-repeat;
+  background-size: contain;
+  filter: drop-shadow(0 0 1px #ece6d8) drop-shadow(0 0 1px #ece6d8) drop-shadow(6px 5px 0 #3fd3e0) drop-shadow(0 0 22px rgba(63,211,224,.45));
+  transform: rotate(-4deg);
+}
+
+#header .heading a,
+#header .heading a:visited {
+  position: relative;
+  font-family: 'Avenir Next Condensed','Arial Narrow','Roboto Condensed','Inter Display',sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: .45vw;
+  color: #f2f8fb;
+  text-shadow: 0 0 20px rgba(63,211,224,.55), 0 2px 0 #000;
+}
+
+#header #search input.button {
+  background: #ff7a1a;
+  border-color: #ff7a1a;
+  color: #120700;
+}
+
+/* ---------- Page headings: clash shadow + eye mark (Mask vs Mask) ---------- */
+#main>h2.heading,
+#main>h2,
+#main.works-show #workskin .preface h2.title,
+#main.chapters-show #workskin .preface h2.title {
+  font-family: Impact,'Haettenschweiler','Arial Narrow Bold','Avenir Next Condensed','Inter Display',sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: #f4f1ea;
+}
+
+#main>h2.heading,
+#main>h2 {
+  text-shadow: -2px 0 0 rgba(255,122,26,.75), 2px 0 0 rgba(63,211,224,.75);
+}
+
+#main.works-show #workskin .preface h2.title,
+#main.chapters-show #workskin .preface h2.title {
+  font-size: 46px;
+  text-shadow: -3px 0 0 #ff7a1a, 3px 0 0 #3fd3e0;
+}
+
+#main>h2.heading:after,
+#main>h2:after,
+#main.works-show #workskin .preface h2.title:after,
+#main.chapters-show #workskin .preface h2.title:after {
+  content: '';
+  display: block;
+  width: 150px;
+  height: 12px;
+  margin: 4px 0 0;
+  border-bottom: 6px solid #2fc2b6;
+  border-radius: 0 0 50% 50%;
+  transform: rotate(-4deg) skewX(-30deg);
+}
+
+#main.works-show #workskin .preface h2.title:after,
+#main.chapters-show #workskin .preface h2.title:after {
+  margin: 6px auto 0;
+  width: 190px;
+}
+
+/* ---------- Cards (Sexta) + split strip (Mask vs Mask) ---------- */
+li.blurb,
+#main dl.work.meta,
+form.filters {
+  border: 1px solid rgba(63,211,224,.3);
+  border-radius: 14px;
+  background-color: #0c0e13;
+  background-image: linear-gradient(90deg,#ff7a1a 0,#ff7a1a 50%,#3fd3e0 50%,#3fd3e0 100%);
+  background-size: 100% 4px;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  box-shadow: 0 14px 34px rgba(0,0,0,.7);
+}
+
+li.blurb {
+  position: relative;
+  border-left: 4px solid #3fd3e0;
+}
+
+li.blurb:hover {
+  border-left-color: #ff7a1a;
+}
+
+/* Hollow skull in the corner of every work */
+li.blurb:after {
+  content: '';
+  position: absolute;
+  display: block;
+  visibility: visible;
+  clear: none;
+  top: 18px;
+  right: 18px;
+  width: 56px;
+  height: 46px;
+  background: url("https://64.media.tumblr.com/cb9ba735bbf50dcb9e716c99cff70073/ee0cc403eee83dcb-c4/s640x960/06e0030898b5a495e88472051a3280ed57632ed2.png") center no-repeat;
+  background-size: contain;
+  filter: invert(1) brightness(.9);
+  opacity: .5;
+}
+
+li.blurb .header h4.heading,
+li.blurb .header h5.fandoms {
+  margin-right: 66px;
+}
+
+/* the fic page: teeth on top, then the split strip */
+#workskin {
+  border: 1px solid rgba(63,211,224,.3);
+  border-top: 0;
+  border-radius: 14px;
+  padding-top: 52px;
+  background-color: #0c0e13;
+  background-image:
+    linear-gradient(160deg,#ece6d8 50%,rgba(236,230,216,0) 50%),
+    linear-gradient(200deg,#ece6d8 50%,rgba(236,230,216,0) 50%),
+    linear-gradient(90deg,#ff7a1a 0,#ff7a1a 50%,#3fd3e0 50%,#3fd3e0 100%),
+    linear-gradient(180deg,rgba(63,211,224,.08),rgba(12,14,19,0) 280px);
+  background-size: 18px 18px,18px 18px,100% 4px,100% 100%;
+  background-position: 0 0,0 0,0 18px,0 0;
+  background-repeat: repeat-x,repeat-x,no-repeat,no-repeat;
+  box-shadow: 0 14px 34px rgba(0,0,0,.7);
+}
+
+/* the 6 over each chapter title */
+#chapters .chapter .preface h3.title:after {
+  content: '';
+  display: block;
+  width: 46px;
+  height: 52px;
+  margin: 10px auto 0;
+  background: url("https://64.media.tumblr.com/3ac6b9b29533b67ef9dbfc6b5e8c398f/ee0cc403eee83dcb-10/s640x960/3277abaa64758be57540c1e1c253ad239c4988eb.png") center no-repeat;
+  background-size: contain;
+  filter: drop-shadow(0 0 1px #ece6d8) drop-shadow(3px 3px 0 #3fd3e0);
+}
+
+#chapters div.userstuff>p:first-of-type:first-letter {
+  float: left;
+  margin: 6px 10px 0 0;
+  font-size: 3.4em;
+  line-height: .85;
+  color: #ff8a2b;
+  text-shadow: 0 0 18px rgba(255,122,26,.45);
+}
+
+/* Kudos: the ship gradient */
+#main #new_kudo input,
+#main #kudo_submit {
+  background: linear-gradient(90deg,#3fd3e0,#ff7a1a);
+  border-color: transparent;
+  color: #04080c;
+}
+
+/* ---------- Footer: teeth + a little skull ---------- */
+#footer {
+  position: relative;
+  border-top: 0;
+  padding-top: 44px;
+  background-color: #050608;
+  background-image:
+    linear-gradient(340deg,#ece6d8 50%,rgba(236,230,216,0) 50%),
+    linear-gradient(20deg,#ece6d8 50%,rgba(236,230,216,0) 50%);
+  background-size: 18px 20px;
+  background-repeat: repeat-x;
+}
+
+#footer:after {
+  content: '';
+  display: block;
+  clear: both;
+  width: 44px;
+  height: 36px;
+  margin: 18px auto 0;
+  background: url("https://64.media.tumblr.com/cb9ba735bbf50dcb9e716c99cff70073/ee0cc403eee83dcb-c4/s640x960/06e0030898b5a495e88472051a3280ed57632ed2.png") center no-repeat;
+  background-size: contain;
+  filter: invert(1) brightness(.85);
+  opacity: .6;
+}
